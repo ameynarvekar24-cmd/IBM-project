@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Investment Analyst</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#0f172a;color:#fff;line-height:1.6}
+header{background:linear-gradient(135deg,#0ea5e9,#2563eb);padding:18px 8%;}
+nav{display:flex;justify-content:space-between;align-items:center}
+nav a{color:#fff;text-decoration:none;margin-left:20px}
+.hero{padding:90px 8%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.hero h1{font-size:52px}
+.hero p{max-width:560px;margin:20px 0;color:#dbeafe}
+.btn{display:inline-block;background:#22c55e;color:#fff;padding:12px 22px;border-radius:8px;text-decoration:none}
+.card-wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;padding:60px 8%}
+.card{background:#1e293b;padding:22px;border-radius:14px;box-shadow:0 0 12px rgba(0,0,0,.25)}
+.card:hover{transform:translateY(-5px);transition:.3s}
+section h2{text-align:center;margin-top:30px;font-size:34px}
+.steps{padding:50px 8%}
+.step{background:#1e293b;margin:15px 0;padding:18px;border-left:5px solid #38bdf8;border-radius:8px}
+.prompts{padding:50px 8%}
+.prompt{background:#0ea5e9;padding:16px;border-radius:10px;margin:12px 0}
+footer{text-align:center;background:#020617;padding:20px;margin-top:40px;color:#94a3b8}
+</style>
+</head>
+<body>
+<script>
+  window.wxOConfiguration = {
+    orchestrationID: "7a3dca28f741435b8cf6468ad3feaf5e_456909f5-819a-458c-b43c-cb0ea6f79d26",
+    hostURL: "https://au-syd.watson-orchestrate.cloud.ibm.com",
+    rootElementID: "root",
+    deploymentPlatform: "ibmcloud",
+    crn: "crn:v1:bluemix:public:watsonx-orchestrate:au-syd:a/7a3dca28f741435b8cf6468ad3feaf5e:456909f5-819a-458c-b43c-cb0ea6f79d26::",
+    chatOptions: {
+        agentId: "50e74afe-76bb-429d-88d0-c2f42fc459ab", 
+    }
+  };
+  setTimeout(function () {
+    const script = document.createElement('script');
+    script.src = `${window.wxOConfiguration.hostURL}/wxochat/wxoLoader.js?embed=true`;
+    script.addEventListener('load', function () {
+        wxoLoader.init();
+    });
+    document.head.appendChild(script);
+  }, 0);                     
+</script>
+<header>
+<nav>
+<h2>📈 AI Investment Analyst</h2>
+<div>
+<a href="#features">Features</a>
+<a href="#workflow">Workflow</a>
+<a href="#prompts">Prompts</a>
+</div>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h1>Smart Investment Analysis Powered by AI</h1>
+<p>Automate financial data gathering, analyze company performance, benchmark competitors, detect risks, and generate AI-powered investment recommendations.</p>
+<a class="btn" href="#prompts">Start Analysis</a>
+</div>
+<div>
+<img src="https://dummyimage.com/420x280/1e40af/ffffff&text=AI+Investment+Dashboard" width="420" alt="dashboard">
+</div>
+</section>
+
+<section id="features">
+<h2>Key Features</h2>
+<div class="card-wrap">
+<div class="card"><h3>📊 Data Gathering</h3><p>Collect financial reports, stock prices, earnings, and market news from trusted sources.</p></div>
+<div class="card"><h3>📈 Financial Analysis</h3><p>Calculate KPIs, ratios, profitability, and growth metrics automatically.</p></div>
+<div class="card"><h3>⚠️ Risk Detection</h3><p>Identify financial, operational, and market risks using AI insights.</p></div>
+<div class="card"><h3>🤖 AI Recommendation</h3><p>Receive Buy, Hold, or Sell suggestions with reasoning and confidence.</p></div>
+</div>
+</section>
+
+<section id="workflow" class="steps">
+<h2>Sequential Workflow</h2>
+<div class="step"><b>1.</b> Understand the investment query.</div>
+<div class="step"><b>2.</b> Gather financial data from trusted sources.</div>
+<div class="step"><b>3.</b> Validate and clean the collected data.</div>
+<div class="step"><b>4.</b> Analyze KPIs, ratios, competitors, and market sentiment.</div>
+<div class="step"><b>5.</b> Detect trends and investment risks.</div>
+<div class="step"><b>6.</b> Generate structured reports and recommendations.</div>
+</section>
+
+<section id="prompts" class="prompts">
+<h2>Quick Start Prompts</h2>
+<div class="prompt">Analyze the investment potential of Tesla using the latest financial data.</div>
+<div class="prompt">Compare Apple and Microsoft based on valuation, growth, and risk.</div>
+<div class="prompt">Generate an investment report for NVIDIA with AI recommendations.</div>
+</section>
+
+<footer>
+<h3>AI Investment Analyst</h3>
+<p>Single Page HTML & CSS Project | Intelligent Sequential Task Agent</p>
+</footer>
+
+</body>
+</html>
